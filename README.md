@@ -43,4 +43,4 @@ Se aplican permisos diferenciados según los roles, validaciones de nombres de u
 
 ## 7. Autor
 
-Integrante responsable del módulo: [anyosa calderon jose]
+Integrante responsable del módulo: Anyosa Calderón José
